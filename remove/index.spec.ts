@@ -1,4 +1,4 @@
-import { flagly } from "./index"
+import { flagly } from "../index"
 
 describe("flagly.remove", () => {
 	it("mutability", () => {

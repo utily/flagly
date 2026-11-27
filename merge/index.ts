@@ -1,4 +1,4 @@
-import { Flags } from "./Flags"
+import { Flags } from "../Flags"
 export function merge(...flags: Flags[]): Flags {
 	return flags.reduce<Flags>(
 		(result, flag) =>

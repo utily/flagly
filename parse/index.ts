@@ -1,7 +1,7 @@
-import { Flags } from "./Flags"
-import { set } from "./set"
-import { Token } from "./Token"
-import { unset } from "./unset"
+import { Flags } from "../Flags"
+import { set } from "../set"
+import { Token } from "../Token"
+import { unset } from "../unset"
 
 export function parse(flags: string | Iterator<Token>, result: Flags = {}): Flags {
 	const iterator = typeof flags == "string" ? Token.tokenize(flags) : flags

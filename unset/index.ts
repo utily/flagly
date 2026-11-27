@@ -1,4 +1,4 @@
-import { Flags } from "./Flags"
+import { Flags } from "../Flags"
 
 export const unset = Object.assign(unsetFlags, { path: unsetPaths })
 function unsetFlags(flags: Readonly<Flags>, ...flag: string[]): Flags {

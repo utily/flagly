@@ -1,4 +1,4 @@
-import { Flags } from "./Flags"
+import { Flags } from "../Flags"
 
 export const get = Object.assign(getFlags, { path: getPaths })
 function getFlags(flags?: Readonly<Flags>, ...flag: string[]): Flags | boolean | undefined {

@@ -1,4 +1,4 @@
-import { Flags } from "./Flags"
+import { Flags } from "../Flags"
 export const set = Object.assign(setFlags, { path: setPaths })
 function setFlags(flags: Readonly<Flags>, ...flag: string[]): Flags {
 	const key = flag.at(0)

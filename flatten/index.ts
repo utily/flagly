@@ -1,4 +1,4 @@
-import { Flags } from "./Flags"
+import { Flags } from "../Flags"
 
 export function flatten(flags: Flags): [string[], boolean][] {
 	const result: [string[], boolean][] = []

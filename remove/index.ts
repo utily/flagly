@@ -1,4 +1,4 @@
-import { Flags } from "./Flags"
+import { Flags } from "../Flags"
 
 export const remove = Object.assign(removeFlags, { path: removePaths })
 function removeFlags(flags: Readonly<Flags>, ...flag: string[]): Flags {

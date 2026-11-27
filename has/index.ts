@@ -1,6 +1,6 @@
-import { Flags } from "./Flags"
-import { flatten } from "./flatten"
-import { get } from "./get"
+import { Flags } from "../Flags"
+import { flatten } from "../flatten"
+import { get } from "../get"
 
 export function has(flags: Flags, requirements: Flags): boolean {
 	return flatten(requirements).every(([path, value]) => compare(value, get(flags, ...path)))

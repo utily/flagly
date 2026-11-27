@@ -1,4 +1,4 @@
-import { flagly } from "./index"
+import { flagly } from "../index"
 
 describe("flagly.flatten", () => {
 	it("ignores unsupported values", () => {
